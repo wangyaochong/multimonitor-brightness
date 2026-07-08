@@ -1,0 +1,24 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "wyc"
+            }
+        ],
+        "Category": "Hardware",
+        "Description": "Adjust brightness of all monitors via xrandr",
+        "Description[zh_CN]": "通过 xrandr 调整所有显示器亮度",
+        "Icon": "video-display-brightness",
+        "Id": "org.kde.plasma.multimonitor-brightness",
+        "License": "GPL3",
+        "Name": "Multi-Monitor Brightness",
+        "Name[zh_CN]": "多显示器亮度",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-Plasma-NotificationArea": true,
+    "X-Plasma-NotificationAreaCategory": "Hardware",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "KPackageStructure": "Plasma/Applet"
+}
