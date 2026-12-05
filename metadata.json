@@ -6,8 +6,8 @@
             }
         ],
         "Category": "Hardware",
-        "Description": "Adjust brightness of all monitors via xrandr",
-        "Description[zh_CN]": "通过 xrandr 调整所有显示器亮度",
+        "Description": "Adjust brightness of all monitors (KWin brightness/dimming)",
+        "Description[zh_CN]": "调整所有显示器亮度（KWin 亮度/调光）",
         "Icon": "video-display-brightness",
         "Id": "org.kde.plasma.multimonitor-brightness",
         "License": "GPL3",
